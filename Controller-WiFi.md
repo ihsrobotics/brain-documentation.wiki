@@ -1,4 +1,3 @@
-## WiFi Access 
 This applies to both the `wallaby` and `wombat` controllers.  
 One way to connect directly to a controller is through a WiFi network.  
 To access the web interface, enter `192.168.125.1:8888` in the browser after connecting.  
